@@ -6,3 +6,5 @@ seaborn
 joblib
 notebook
 ipykernel
+streamlit>=1.50
+plotly>=5.24

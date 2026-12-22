@@ -9,7 +9,7 @@ Classification du signal de marché, achat ou vente, à partir des données Bits
 | 3. Préparation des données | `notebooks/03_preparation_donnees.ipynb` | 4 |
 | 4. Modélisation | `notebooks/04_modelisation.ipynb` | 5.1 et 5.2 |
 | 5. Évaluation | `notebooks/05_evaluation.ipynb` | 5.3 et 5.4 |
-| 6. Déploiement | `src/predire.py` | section ajoutée |
+| 6. Déploiement | `app.py`, `src/predire.py` | section ajoutée |
 
 ## Lancer le projet
 
@@ -18,7 +18,8 @@ python -m venv venv
 source venv/bin/activate        # Windows : venv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook                # exécuter les notebooks dans l'ordre 02 -> 05
-python src/predire.py
+python src/predire.py           # signal dans le terminal
+streamlit run app.py            # application web
 ```
 
 Projet pédagogique : ce n'est pas un conseil d'investissement.
