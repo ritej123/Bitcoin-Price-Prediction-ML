@@ -1,0 +1,12 @@
+.git
+.github
+venv
+.venv
+**/__pycache__
+.ipynb_checkpoints
+.pytest_cache
+notebooks
+reports
+docs
+tests
+data/processed
